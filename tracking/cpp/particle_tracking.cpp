@@ -102,7 +102,7 @@ ParticleResult Particle::get_result() const {
 
 // gate test
 Gate make_gate(double sx, double st) {
-  constexpr double CHI2_DF3_P95 = 7.81472; // 95% quantile for 3 dimensions.
+  constexpr double CHI2_DF3_P95 = 7.81; // 95% quantile for 3 dimensions.
   return Gate{1.0 / (sx * sx), 1.0 / (st * st), CHI2_DF3_P95};
 }
 
