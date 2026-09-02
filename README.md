@@ -1,6 +1,6 @@
 # evsMarineSnow
 
-Analysis code used for the UEP manuscript.
+Analysis code used for the Underwater Event Profiler (UEP) manuscript.
 
 This repository converts Prophesee event-camera recordings into event-based
 particle tracks, projected particle area, equivalent circular diameter, and
@@ -111,7 +111,7 @@ Then build the residence-time-weighted EVS reference PSD:
 python samplingAnalysis/build_reference_psd.py -i input_size_gt05.csv
 ```
 
-Optional virtual-frame analysis:
+Optional pseudo-frame analysis:
 
 ```bash
 python samplingAnalysis/particle_frame_detections.py -i input_size_gt05.csv
@@ -137,8 +137,7 @@ size bin and are not normalized by bin width.
 - Sensor size: 1280 × 720 px
 - Spatial calibration: 0.153 mm px⁻¹
 - Minimum track size: 8 events
-- PSD bins: geometric ratio 1.1447 from 0.5 mm; nominal upper setting 13 mm
-  (final generated edge: 14.6643 mm)
+- PSD bins: start at 0.5 mm with an adjacent-bin ratio of 1.1447
 - Geometric observation volume: 0.253 L
 
 Most settings are fixed in the source code. Only the area-window step and
